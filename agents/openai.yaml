@@ -1,0 +1,4 @@
+interface:
+  display_name: "Intent to Prompt"
+  short_description: "Turn fuzzy intent into target-AI-ready prompts"
+  default_prompt: "Use $intent-to-prompt to clarify my idea and turn it into a prompt for the target AI."
